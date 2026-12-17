@@ -1,21 +1,21 @@
 # Aoi Minamoto
 
-**Industrial AI Architect | Manufacturing AI Engineer | Founder & CEO, AImoji LLC**
+**Industrial AI Architect | Physical AI & Machine Vision | Manufacturing AI Engineer | Founder & CEO, AImoji LLC**
 
-I design governed industrial AI systems that transform multilingual plant knowledge, engineering workflows, and manufacturing data into reliable, scalable production tools.
+I design and develop industrial AI systems that connect manufacturing knowledge, machine perception, and engineering workflows with real-world production requirements.
 
-My work bridges hands-on manufacturing engineering, AI system architecture, computer vision, knowledge governance, and human-centered product design — with a focus on operational reliability, measurable engineering impact, and cross-plant adoption.
+My work spans the architecture and deployment of governed AI tools, machine vision inspection, intelligent quality, and edge AI. I focus on advancing Physical AI at the intersection of manufacturing automation, reliable machine perception, and human-machine interaction — translating AI capabilities into practical, scalable engineering systems.
 
 ---
 
 ## Current Focus
 
-- Industrial AI architecture and AI-ready manufacturing knowledge infrastructure
-- Automated visual inspection, intelligent quality, and industrial computer vision
-- Multilingual PLC, HMI, MES, and engineering terminology governance
-- Human-centered engineering tools designed around plant-floor requirements
-- Resilient AI document workflows, deterministic validation, and operational controls
-- Pilot-to-production architecture, edge AI, and cross-plant Yokoten (horizontal deployment)
+- **Industrial AI & Physical AI:** Connecting AI inference, machine perception, manufacturing automation, and human-machine interaction
+- **Machine vision & intelligent quality:** Automated inspection, imaging optimization, model evaluation, and reliable edge deployment
+- **Manufacturing AI architecture:** AI-ready knowledge infrastructure, multilingual engineering terminology governance, and PLC/HMI/MES workflows
+- **Production reliability:** Deterministic validation, operational controls, observability, and resilient inference workflows
+- **Multi-site scalability:** Pilot-to-production architecture, reusable deployment patterns, and cross-plant Yokoten (horizontal deployment)
+- **Human-centered AI:** Practical engineering interfaces and research into voice-enabled human-robot interaction
 
 ---
 
@@ -37,13 +37,14 @@ A public-safe portfolio of industrial AI architecture, engineering prototypes, d
 
 ### [KinaBot](https://github.com/usekina/kina)
 
-An AImoji LLC initiative exploring multilingual, human-centered speech AI for longitudinal cognitive wellness reflection. My research interests also include human-robot interaction and responsible voice intelligence for real-world applications.
+An AImoji LLC initiative exploring multilingual, human-centered speech AI for longitudinal cognitive wellness reflection. Building on this research, I am exploring voice intelligence for human-robot interaction as an independent Physical AI research and development direction.
 
 ---
 
 ## Technical Leadership & Industrial Impact
 
-- Design AI architectures that address real manufacturing engineering and quality challenges
+- Design industrial AI architectures that address real manufacturing engineering and quality challenges
+- Advance machine vision inspection through imaging, model evaluation, usability, and deployment reliability
 - Develop and deploy AI-enabled tools supporting operational engineering workflows
 - Define boundaries between deterministic engineering controls and generative AI
 - Design systems for reliability, validation, recovery, task isolation, and measurable performance
@@ -66,7 +67,7 @@ An AImoji LLC initiative exploring multilingual, human-centered speech AI for lo
 
 ## Background
 
-Cross-domain experience across automotive manufacturing, battery production, industrial controls, computer vision, data science, and human-centered AI. I hold a master's degree in Data Science from Indiana University Bloomington and a master's degree in Economics from Keio University.
+Cross-domain experience across automotive manufacturing, battery production, industrial controls, machine vision, data science, and human-centered AI. I hold a master's degree in Data Science from Indiana University Bloomington and a master's degree in Economics from Keio University.
 
 My independent research and entrepreneurship through AImoji LLC are distinct from my manufacturing engineering work.
 
@@ -74,4 +75,4 @@ My independent research and entrepreneurship through AImoji LLC are distinct fro
 
 ## Vision
 
-Build dependable, human-centered industrial AI systems that turn engineering knowledge into scalable intelligence and support the next generation of manufacturing.
+Advance reliable, human-centered Physical AI in manufacturing by connecting machine perception, engineering knowledge, and real-world operational requirements with scalable industrial AI systems.
