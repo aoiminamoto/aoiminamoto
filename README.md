@@ -1,21 +1,21 @@
 # Aoi Minamoto
 
-Industrial AI Architect | Manufacturing Controls Engineer | Founder & CEO, AImoji LLC
+**Industrial AI Architect | Manufacturing AI Engineer | Founder & CEO, AImoji LLC**
 
-I design governed AI systems that transform multilingual plant knowledge, controls terminology, and engineering workflows into reliable manufacturing tools.
+I design governed industrial AI systems that transform multilingual plant knowledge, engineering workflows, and manufacturing data into reliable, scalable production tools.
 
-My work connects hands-on manufacturing experience with AI architecture, knowledge governance, resilient document processing, and human-centered plant-floor product design.
+My work bridges hands-on manufacturing engineering, AI system architecture, computer vision, knowledge governance, and human-centered product design — with a focus on operational reliability, measurable engineering impact, and cross-plant adoption.
 
 ---
 
 ## Current Focus
 
-- Governed industrial AI systems for manufacturing
-- AI-ready manufacturing knowledge infrastructure
-- Multilingual PLC, HMI, MES, and engineering terminology
-- Human-centered tools designed around plant-floor output requirements
-- Resilient AI document workflows, validation, and operational controls
-- Pilot-to-production architecture and cross-plant Yokoten
+- Industrial AI architecture and AI-ready manufacturing knowledge infrastructure
+- Automated visual inspection, intelligent quality, and industrial computer vision
+- Multilingual PLC, HMI, MES, and engineering terminology governance
+- Human-centered engineering tools designed around plant-floor requirements
+- Resilient AI document workflows, deterministic validation, and operational controls
+- Pilot-to-production architecture, edge AI, and cross-plant Yokoten (horizontal deployment)
 
 ---
 
@@ -35,35 +35,43 @@ A requirement-specific translation quality layer designed around plant-floor use
 
 A public-safe portfolio of industrial AI architecture, engineering prototypes, decision records, validation evidence, and manufacturing knowledge-system concepts built with synthetic or sanitized examples.
 
----
+### [KinaBot](https://github.com/usekina/kina)
 
-## Engineering Leadership
-
-- Convert ambiguous plant problems into governed AI system architectures
-- Define boundaries between deterministic engineering controls and generative reasoning
-- Design for reviewability, recovery, task isolation, and measurable operation
-- Translate plant-floor user requirements into explicit software output contracts
-- Establish responsible public/private boundaries for industrial AI evidence
-- Build a path from engineering pilot to managed production service and Yokoten
+An AImoji LLC initiative exploring multilingual, human-centered speech AI for longitudinal cognitive wellness reflection. My research interests also include human-robot interaction and responsible voice intelligence for real-world applications.
 
 ---
 
-## Research and Professional Service
+## Technical Leadership & Industrial Impact
 
+- Design AI architectures that address real manufacturing engineering and quality challenges
+- Develop and deploy AI-enabled tools supporting operational engineering workflows
+- Define boundaries between deterministic engineering controls and generative AI
+- Design systems for reliability, validation, recovery, task isolation, and measurable performance
+- Enable knowledge standardization and scalable adoption across manufacturing environments
+- Translate plant-floor user requirements into practical, maintainable engineering products
+
+---
+
+## Research, Recognition & Professional Service
+
+- IEEE Senior Member
 - Two first-author ACM HCI papers
-- 96+ ACM SIGCHI paper reviews across HCI/HRI
-- CES 2026 Innovation Awards judge
+- 96+ ACM SIGCHI paper reviews across HCI and HRI
+- CES Innovation Awards judge (2026 and 2027)
+- Invited speaker, CES 2027 — Digital Twins in Manufacturing
+- IEEE ICLT 2026 paper accepted: *KinaBot for Cognitive Wellness Through Multilingual Longitudinal Speech Reflection*
+- AImoji LLC selected for the CES 2027 Japan Pavilion
 
 ---
 
 ## Background
 
-Cross-domain experience across advanced manufacturing, battery production, industrial controls, AI system development, multilingual engineering workflows, and human-centered AI research.
+Cross-domain experience across automotive manufacturing, battery production, industrial controls, computer vision, data science, and human-centered AI. I hold a master's degree in Data Science from Indiana University Bloomington and a master's degree in Economics from Keio University.
 
-I focus on turning fragmented shop-floor expertise into structured, governed systems that support reliable AI-assisted engineering and real-world decision making.
+My independent research and entrepreneurship through AImoji LLC are distinct from my manufacturing engineering work.
 
 ---
 
 ## Vision
 
-Transform fragmented manufacturing knowledge into scalable, human-centered industrial AI systems.
+Build dependable, human-centered industrial AI systems that turn engineering knowledge into scalable intelligence and support the next generation of manufacturing.
