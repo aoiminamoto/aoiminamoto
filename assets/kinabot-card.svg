@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="235" viewBox="0 0 1200 235" role="img" aria-labelledby="title desc">
+<title id="title">KinaBot — Flagship independent project</title><desc id="desc">Multilingual speech reflection, local transcription, personal history and AWS deployment. Actively developed application.</desc>
+<rect x="1" y="1" width="1198" height="233" rx="18" fill="#fff7ef" stroke="#e7d3c1" stroke-width="2"/>
+<rect x="1" y="1" width="10" height="233" rx="5" fill="#c44924"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="36" y="39" fill="#9c472d" font-size="13" font-weight="700" letter-spacing="2">FLAGSHIP INDEPENDENT PROJECT</text><text x="34" y="87" fill="#382b24" font-size="40" font-weight="700">KinaBot</text>
+<text x="36" y="122" fill="#5e5147" font-size="21">Multilingual speech reflection for healthy aging.</text>
+<text x="36" y="157" fill="#79695b" font-size="17">English · Japanese · Chinese</text>
+<g font-size="14" fill="#813c27"><rect x="36" y="181" width="166" height="28" rx="14" fill="#f6e2d5"/><text x="52" y="200">Local transcription</text><rect x="214" y="181" width="149" height="28" rx="14" fill="#f6e2d5"/><text x="230" y="200">Personal history</text><rect x="375" y="181" width="163" height="28" rx="14" fill="#f6e2d5"/><text x="391" y="200">AWS deployment</text></g>
+<rect x="912" y="24" width="257" height="29" rx="14" fill="#e6eee3"/><text x="930" y="44" fill="#345e39" font-size="14">ACTIVELY DEVELOPED APPLICATION</text></g>
+<g transform="translate(891 83)" fill="none" stroke="#c44924" stroke-linecap="round"><rect x="0" y="36" width="4" height="16" rx="2" fill="#c44924"/><path d="M19 28v32m20-48v64m20-43v23m20-56v88m20-70v52m20-34v16m20-41v66m20-48v30m20-40v50m20-31v12m20-23v34" stroke-width="6"/></g>
+</svg>
