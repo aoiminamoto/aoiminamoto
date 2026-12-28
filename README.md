@@ -19,6 +19,14 @@ I build AI systems for real engineering workflows and everyday human needs. My w
 
 **MoodMirror AI** explores the same interest in personal patterns through writing. Its public repository includes the feature analysis and baseline comparison implementation.
 
+## University Collaboration
+
+**University of Glasgow, United Kingdom**  
+Research collaboration with Dr. Shaun Macdonald exploring KinaBot speech analytics in socially assistive robotics and augmented reality. The collaboration grew from discussions at MobileHCI 2025. [Public collaboration announcement](https://www.linkedin.com/posts/aoiminamoto_college-of-science-engineering-activity-7445603273132306432-F8T3)
+
+**Purdue University, United States**  
+Industry partner for the GRAD 588/589 MSDS/MSAI Capstone, supporting student work on KinaBot's personal baselines, longitudinal insights, and explainable analysis. The Fall 2026 collaboration led to planning for continued collaboration in Spring 2027.
+
 ## Industrial Engineering Experience
 
 My manufacturing work is subject to confidentiality obligations. This profile summarizes that experience at the level of engineering disciplines and responsibilities.
