@@ -1,4 +1,4 @@
-![Aoi Minamoto — AI Systems Engineer. Three first-author papers, including one forthcoming, 108 paper reviews, IEEE Senior Member.](assets/profile-banner.svg)
+![Aoi Minamoto — Physical AI for Manufacturing, Industrial Automation and Machine Vision Inspection. Three first-author papers, including one forthcoming, 108 paper reviews, IEEE Senior Member.](assets/profile-banner.svg)
 
 <p align="center">
   <a href="https://github.com/usekina/kina"><strong>KinaBot</strong></a> &nbsp;·&nbsp;
@@ -7,7 +7,11 @@
   <a href="https://www.linkedin.com/in/aoiminamoto/"><strong>LinkedIn</strong></a>
 </p>
 
-I build AI systems for real engineering workflows and everyday human needs. My work spans manufacturing engineering, machine vision, and multilingual speech applications, with a focus on validation, usability, and dependable deployment.
+**Physical AI for Manufacturing · Industrial Automation · Machine Vision Inspection**
+
+I develop Physical AI systems for manufacturing, connecting machine perception, industrial automation, and automated visual inspection. My engineering focus spans imaging and model evaluation, integration with industrial controls, and validation for reliable operation in production environments.
+
+As Founder of AImoji LLC, I also develop human-centered speech and language applications, including KinaBot.
 
 ## Selected Public Work
 
@@ -27,14 +31,14 @@ Research collaboration with Dr. Shaun Macdonald exploring KinaBot speech analyti
 **Purdue University, United States**  
 Industry partner for the GRAD 588/589 MSDS/MSAI Capstone, supporting student work on KinaBot's personal baselines, longitudinal insights, and explainable analysis. The Fall 2026 collaboration led to planning for continued collaboration in Spring 2027.
 
-## Industrial Engineering Experience
+## Physical AI & Manufacturing Engineering
 
 My manufacturing work is subject to confidentiality obligations. This profile summarizes that experience at the level of engineering disciplines and responsibilities.
 
-- Manufacturing AI architecture and engineering knowledge workflows
-- Machine vision inspection, imaging optimization, and model evaluation
-- Industrial controls and multilingual engineering interfaces
-- Validation, operational reliability, and reusable deployment practices
+- **Physical AI for manufacturing** — connect machine perception with automation and engineering workflows.
+- **Automated visual inspection** — imaging optimization, inspection model evaluation, and integration into quality workflows.
+- **Industrial automation** — integrate AI capabilities with industrial controls and operator interfaces.
+- **Engineering reliability** — define validation criteria, evaluate failure modes, and develop maintainable deployment practices.
 
 My independent research and entrepreneurship through AImoji LLC are distinct from my manufacturing engineering work.
 
@@ -45,7 +49,7 @@ My independent research and entrepreneurship through AImoji LLC are distinct fro
 - Design understandable interfaces, traceable results, and recovery paths.
 - Investigate failures and turn lessons into reproducible checks.
 
-My current research interests include Physical AI, machine perception, and voice-enabled human–robot interaction.
+My research also explores voice-enabled human–robot interaction and human-centered AI.
 
 ## Research & Professional Service
 
