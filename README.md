@@ -38,7 +38,7 @@ My current research interests include Physical AI, machine perception, and voice
 ## Research & Professional Service
 
 - IEEE Senior Member
-- Two first-author ACM HCI papers
+- Three first-author papers — two ACM HCI papers and one accepted IEEE LifeTech paper, forthcoming
 - 108 paper reviews across HCI and HRI
 - CES Innovation Awards judge, 2026 and 2027
 - Invited speaker, CES 2027 — Digital Twins in Manufacturing
