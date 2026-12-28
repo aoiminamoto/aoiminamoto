@@ -1,15 +1,19 @@
-# Aoi Minamoto
+![Aoi Minamoto — AI Systems Engineer. Three first-author papers, including one forthcoming, 108 paper reviews, IEEE Senior Member.](assets/profile-banner.svg)
 
-**AI Systems Engineer · Manufacturing & Human-Centered AI · Founder, AImoji LLC**
+<p align="center">
+  <a href="https://github.com/usekina/kina"><strong>KinaBot</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/aoiminamoto/MoodMirror-AI"><strong>MoodMirror AI</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.kinabot.com/"><strong>Website</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/aoiminamoto/"><strong>LinkedIn</strong></a>
+</p>
 
 I build AI systems for real engineering workflows and everyday human needs. My work spans manufacturing engineering, machine vision, and multilingual speech applications, with a focus on validation, usability, and dependable deployment.
 
 ## Selected Public Work
 
-| Project | Purpose | Engineering focus | Stage |
-| --- | --- | --- | --- |
-| [KinaBot](https://github.com/usekina/kina) | Multilingual speech reflection for healthy aging and family conversations | Server-local speech recognition, individual speech and language features, personal history, and AWS deployment | Actively developed application |
-| [MoodMirror AI](https://github.com/aoiminamoto/MoodMirror-AI) | Explore changes in a person's writing against their own history | Reproducible feature extraction, personal baselines, SQLite history, and a FastAPI analysis workflow | Experimental prototype |
+[![KinaBot — multilingual speech reflection, local transcription, personal history and AWS deployment. Actively developed application.](assets/kinabot-card.svg)](https://github.com/usekina/kina)
+
+[![MoodMirror AI — writing-pattern features, personal baselines, SQLite and FastAPI. Experimental prototype.](assets/moodmirror-card.svg)](https://github.com/aoiminamoto/MoodMirror-AI)
 
 **KinaBot** is my flagship independent project through AImoji LLC. It supports English, Japanese, and Chinese speech reflection and helps people explore their own communication patterns over time.
 
