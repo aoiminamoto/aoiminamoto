@@ -39,10 +39,10 @@ My current research interests include Physical AI, machine perception, and voice
 
 - IEEE Senior Member
 - Two first-author ACM HCI papers
-- 96+ ACM SIGCHI paper reviews across HCI and HRI
+- 108 paper reviews across HCI and HRI
 - CES Innovation Awards judge, 2026 and 2027
 - Invited speaker, CES 2027 — Digital Twins in Manufacturing
-- IEEE ICLT 2026 paper accepted — *KinaBot for Cognitive Wellness Through Multilingual Longitudinal Speech Reflection*
+- First-author IEEE LifeTech paper accepted, forthcoming — *KinaBot for Cognitive Wellness Through Multilingual Longitudinal Speech Reflection*
 - AImoji LLC selected for the CES 2027 Japan Pavilion
 
 ## Background & Contact
