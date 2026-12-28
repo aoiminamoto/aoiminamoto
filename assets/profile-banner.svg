@@ -1,17 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
-<title id="title">Aoi Minamoto — AI Systems Engineer</title><desc id="desc">Manufacturing and human-centered AI. Founder of AImoji. Three first-author papers including one forthcoming, 108 paper reviews, IEEE Senior Member.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101e32"/><stop offset="1" stop-color="#233f52"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern></defs>
-<rect width="1200" height="350" rx="22" fill="url(#bg)"/><rect width="1200" height="350" rx="22" fill="url(#grid)"/>
-<circle cx="1090" cy="85" r="155" fill="#ee8859" opacity=".08"/>
-<g fill="none" stroke="#ed9e71" stroke-width="3" opacity=".5"><path d="M890 179h20l9-26 12 66 13-107 14 143 14-111 12 56 11-21h135"/><circle cx="1070" cy="179" r="5" fill="#ed9e71"/><path d="M927 60v37m0 147v38M862 114h35m125-37v35m67 118h40" opacity=".4"/></g>
-<g font-family="Arial, Helvetica, sans-serif">
-<text x="48" y="51" fill="#efad87" font-size="15" font-weight="700" letter-spacing="3">ENGINEERING · RESEARCH · HUMAN IMPACT</text>
-<text x="45" y="127" fill="#fffaf4" font-size="63" font-weight="700" letter-spacing="-2">Aoi Minamoto</text>
-<text x="48" y="171" fill="#e5e9ed" font-size="25">Building reliable AI for real-world needs.</text>
-<text x="48" y="207" fill="#afc4d0" font-size="18">AI Systems Engineer · Manufacturing &amp; Human-Centered AI · Founder, AImoji LLC</text>
-<path d="M48 239H1152" stroke="#fff" stroke-opacity=".15"/>
-<text x="48" y="278" fill="#fffaf4" font-size="26" font-weight="700">3</text><text x="80" y="278" fill="#d0dee6" font-size="17">first-author papers*</text>
-<text x="405" y="278" fill="#fffaf4" font-size="26" font-weight="700">108</text><text x="465" y="278" fill="#d0dee6" font-size="17">paper reviews</text>
-<text x="795" y="278" fill="#fffaf4" font-size="21" font-weight="700">IEEE</text><text x="853" y="278" fill="#d0dee6" font-size="17">Senior Member</text>
-<text x="48" y="320" fill="#9fb5c3" font-size="13">*Two ACM papers + one accepted IEEE LifeTech paper, forthcoming.</text>
-</g></svg>
+  <title id="title">Aoi Minamoto — Physical AI for Manufacturing</title>
+  <desc id="desc">Industrial automation and machine vision inspection. Three first-author papers including one forthcoming, 108 paper reviews, IEEE Senior Member. Abstract machine vision illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f0f9ff"/><stop offset="1" stop-color="#cfe8f8"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#2b6590" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="348" rx="22" fill="url(#bg)" stroke="#bfd9eb"/>
+  <rect x="1" y="1" width="1198" height="348" rx="22" fill="url(#grid)"/>
+  <circle cx="1110" cy="70" r="165" fill="#fff" opacity=".25"/>
+  <g transform="translate(875 66)" fill="none">
+    <rect width="275" height="151" rx="15" fill="#fff" fill-opacity=".38" stroke="#8db7d2"/>
+    <path d="M17 34V17h22m197 0h22v17M17 117v17h22m197 0h22v-17" stroke="#387ca5" stroke-width="3"/>
+    <g fill="#b3d4e9" stroke="#6a9fbe" stroke-width="2">
+      <rect x="37" y="48" width="42" height="49" rx="6"/><rect x="117" y="48" width="42" height="49" rx="6"/><rect x="197" y="48" width="42" height="49" rx="6"/>
+    </g>
+    <path d="M27 112h222" stroke="#6295b4" stroke-width="3"/><path d="M27 73h222" stroke="#297cb0" stroke-width="2" stroke-dasharray="5 5"/>
+    <rect x="109" y="40" width="58" height="65" rx="3" stroke="#247d9b" stroke-width="2"/>
+    <circle cx="245" cy="31" r="12" fill="#e8f8f5" stroke="#5a9e95"/><path d="m239 31 4 4 8-9" stroke="#347e73" stroke-width="2.5"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="48" y="51" fill="#316b91" font-size="15" font-weight="700" letter-spacing="2.5">PHYSICAL AI · AUTOMATION · MACHINE VISION</text>
+    <text x="45" y="127" fill="#173952" font-size="63" font-weight="700" letter-spacing="-2">Aoi Minamoto</text>
+    <text x="48" y="173" fill="#214e70" font-size="28">Physical AI for Manufacturing</text>
+    <text x="48" y="210" fill="#416882" font-size="20">Industrial Automation · Machine Vision Inspection</text>
+    <path d="M48 239H1152" stroke="#7099b5" stroke-opacity=".4"/>
+    <text x="48" y="278" fill="#173952" font-size="26" font-weight="700">3</text><text x="80" y="278" fill="#416882" font-size="17">first-author papers*</text>
+    <text x="405" y="278" fill="#173952" font-size="26" font-weight="700">108</text><text x="465" y="278" fill="#416882" font-size="17">paper reviews</text>
+    <text x="795" y="278" fill="#173952" font-size="21" font-weight="700">IEEE</text><text x="853" y="278" fill="#416882" font-size="17">Senior Member</text>
+    <text x="48" y="320" fill="#4e718a" font-size="13">*Two ACM papers + one accepted IEEE LifeTech paper, forthcoming.</text>
+  </g>
+</svg>
